@@ -1,0 +1,27 @@
+2025-12-04T08:16:40.873Z [404] GET /api/projects/
+Error: No projects found
+    /src/services/projectService.js:89:31)
+    /src/controllers/projectController.js:10:20
+
+2025-12-04T08:22:36.014Z [409] POST /api/projects/
+Error: A project with this title already exists
+    /src/services/projectService.js:74:13)
+    /src/controllers/projectController.js:5:19
+
+2025-12-04T08:26:17.381Z [400] POST /api/projects/
+Error: Deadline cannot be in the past
+    /src/services/projectService.js:31:11)
+    /src/services/projectService.js:52:3)
+    /src/controllers/projectController.js:5:40
+    /src/utils/asyncHandler.js:1:66
+
+2025-12-04T08:26:31.708Z [400] POST /api/projects/
+SyntaxError: Unexpected token 'd', ..."embers": [dadadadada"... is not valid JSON
+
+
+2025-12-04T08:26:40.364Z [400] POST /api/projects/
+SyntaxError: Unexpected token '}', ..."mbers": 
+}
+" is not valid JSON
+
+
