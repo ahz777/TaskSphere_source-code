@@ -25,3 +25,227 @@ SyntaxError: Unexpected token '}', ..."mbers":
 " is not valid JSON
 
 
+2025-12-04T09:36:42.058Z [404] GET /api/projects/
+Error: No projects found
+    /src/services/projectService.js:87:31)
+    /src/controllers/projectController.js:9:20)
+
+2025-12-04T09:36:48.962Z [400] POST /api/projects/
+SyntaxError: Unexpected token '}', ..."mbers": 
+}
+" is not valid JSON
+
+
+2025-12-04T09:36:57.422Z [400] POST /api/projects/
+Error: Deadline cannot be in the past
+    /src/services/projectService.js:31:27)
+    /src/services/projectService.js:49:3)
+    /src/controllers/projectController.js:4:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:37:05.472Z [400] POST /api/projects/
+Error: Deadline cannot be in the past
+    /src/services/projectService.js:31:27)
+    /src/services/projectService.js:49:3)
+    /src/controllers/projectController.js:4:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:37:17.323Z [400] POST /api/projects/
+Error: Invalid deadline date format
+    /src/services/projectService.js:26:36)
+    /src/services/projectService.js:49:3)
+    /src/controllers/projectController.js:4:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:37:21.972Z [400] POST /api/projects/
+SyntaxError: Expected ',' or '}' after property value in JSON at position 67 (line 4 column 17)
+
+
+2025-12-04T09:42:07.378Z [400] POST /api/projects/
+Error: Invalid JSON payload
+    /src/middlewares/jsonErrorHandler.js:6:7)
+
+2025-12-04T09:42:15.817Z [400] POST /api/projects/
+Error: Invalid deadline date format
+    /src/services/projectService.js:26:36)
+    /src/services/projectService.js:49:3)
+    /src/controllers/projectController.js:4:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:42:21.349Z [400] POST /api/projects/
+Error: Invalid JSON payload
+    /src/middlewares/jsonErrorHandler.js:6:7)
+
+2025-12-04T09:42:32.868Z [400] POST /api/projects/
+Error: Deadline cannot be in the past
+    /src/services/projectService.js:31:27)
+    /src/services/projectService.js:49:3)
+    /src/controllers/projectController.js:4:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:42:46.739Z [400] POST /api/projects/
+Error: Invalid JSON payload
+    /src/middlewares/jsonErrorHandler.js:6:7)
+
+2025-12-04T09:47:07.927Z [404] GET /api/projects/
+Error: No projects found
+    /src/services/projectService.js:87:31)
+    /src/controllers/projectController.js:9:20)
+
+2025-12-04T09:47:10.473Z [404] GET /api/projects/
+Error: No projects found
+    /src/services/projectService.js:87:31)
+    /src/controllers/projectController.js:9:20)
+
+2025-12-04T09:47:14.809Z [400] POST /api/projects/
+Error: Deadline cannot be in the past
+    /src/services/projectService.js:31:27)
+    /src/services/projectService.js:49:3)
+    /src/controllers/projectController.js:4:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:49:46.913Z [400] GET /api/projects/693158a87bd7a2ce18fb50c
+Error: Invalid ID format
+    /src/utils/validateObjectId.js:6:11)
+    /src/services/projectService.js:92:3)
+    /src/controllers/projectController.js:14:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:50:14.087Z [400] GET /api/projects/693158a87bd7a2ce18fb50cq
+Error: Invalid ID format
+    /src/utils/validateObjectId.js:6:11)
+    /src/services/projectService.js:92:3)
+    /src/controllers/projectController.js:14:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:50:18.836Z [404] GET /api/projects/693158a87bd7a2ce18fb50c1
+Error: Project not found
+    /src/services/projectService.js:95:23)
+    /src/controllers/projectController.js:14:19)
+
+2025-12-04T09:53:21.631Z [400] PATCH /api/projects/693158a87bd7a2ce18fb50c5
+Error: Deadline cannot be in the past
+    /src/services/projectService.js:31:27)
+    /src/services/projectService.js:111:5)
+    /src/controllers/projectController.js:19:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:53:27.123Z [400] PATCH /api/projects/693158a87bd7a2ce18fb50c
+Error: Invalid ID format
+    /src/utils/validateObjectId.js:6:11)
+    /src/services/projectService.js:101:3)
+    /src/controllers/projectController.js:19:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:53:30.828Z [400] PATCH /api/projects/693158a87bd7a2ce18fb50c6
+Error: Deadline cannot be in the past
+    /src/services/projectService.js:31:27)
+    /src/services/projectService.js:111:5)
+    /src/controllers/projectController.js:19:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:53:42.655Z [404] PATCH /api/projects/693158a87bd7a2ce18fb50c6
+Error: Project not found
+    /src/services/projectService.js:134:26)
+    /src/controllers/projectController.js:19:19)
+
+2025-12-04T09:53:56.698Z [400] PATCH /api/projects/693158a87bd7a2ce18fb50c6
+Error: Invalid JSON payload
+    /src/middlewares/jsonErrorHandler.js:6:7)
+
+2025-12-04T09:55:31.698Z [400] DELETE /api/projects/693158a87bd7a2ce18fb50c
+Error: Invalid ID format
+    /src/utils/validateObjectId.js:6:11)
+    /src/services/projectService.js:157:3)
+    /src/controllers/projectController.js:24:39)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T09:55:35.910Z [404] DELETE /api/projects/693158a87bd7a2ce18fb50c6
+Error: Project not found
+    /src/services/projectService.js:160:23)
+    /src/controllers/projectController.js:24:18)
+
+2025-12-04T11:47:44.191Z [404] GET /api/projects/
+Error: No projects found
+    /src/services/projectService.js:87:31)
+    /src/controllers/projectController.js:9:20)
+
+2025-12-04T11:51:47.973Z [400] DELETE /api/team/693175312beefad742a91b3
+Error: Invalid ID format
+    /src/utils/validateObjectId.js:6:11)
+    /src/services/teamService.js:58:3)
+    /src/controllers/teamController.js:24:36)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T11:51:51.444Z [404] DELETE /api/team/693175312beefad742a91b37
+Error: Team member not found
+    /src/services/teamService.js:61:22)
+    /src/controllers/teamController.js:24:18)
+
+2025-12-04T11:53:08.552Z [404] GET /api/team
+Error: No team members found
+    /src/services/teamService.js:26:30)
+    /src/controllers/teamController.js:9:19)
+
+2025-12-04T11:55:09.971Z [400] POST /api/team
+Error: Name and role are required
+    /src/services/teamService.js:12:11)
+    /src/controllers/teamController.js:4:36)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T11:55:19.639Z [400] POST /api/team
+Error: Name and role are required
+    /src/services/teamService.js:12:11)
+    /src/controllers/teamController.js:4:36)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T12:50:45.122Z [400] POST /api/team
+Error: Invalid JSON payload
+    /src/middlewares/jsonErrorHandler.js:6:7)
+
+2025-12-04T12:51:42.602Z [400] POST /api/projects/
+Error: Project title is required
+    /src/services/projectService.js:37:30)
+    /src/controllers/projectController.js:4:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T12:53:21.784Z [404] GET /api/projects/
+Error: No projects found
+    /src/services/projectService.js:87:31)
+    /src/controllers/projectController.js:9:20)
+
+2025-12-04T12:53:24.303Z [400] POST /api/projects/
+Error: Deadline cannot be in the past
+    /src/services/projectService.js:31:27)
+    /src/services/projectService.js:49:3)
+    /src/controllers/projectController.js:4:40)
+    /src/utils/asyncHandler.js:1:62
+
+2025-12-04T13:46:05.586Z [400] POST /api/team
+Error: Role must be at least 2 characters
+    /src/utils/errorUtils.js:6:11)
+    /src/services/teamService.js:18:5)
+    /src/controllers/teamController.js:4:18)
+
+2025-12-04T13:46:35.303Z [400] POST /api/team
+Error: Role must be at least 2 characters
+    /src/utils/errorUtils.js:6:11)
+    /src/services/teamService.js:18:5)
+    /src/controllers/teamController.js:4:18)
+
+2025-12-04T13:46:57.435Z [400] POST /api/team
+Error: Name must be at least 2 characters
+    /src/utils/errorUtils.js:6:11)
+    /src/services/teamService.js:18:5)
+    /src/controllers/teamController.js:4:18)
+
+2025-12-04T13:53:40.752Z [404] GET /api/team/693190a92beefad742a91b55
+Error: Team member not found
+    /src/services/teamService.js:36:22)
+    /src/controllers/teamController.js:14:18)
+
+2025-12-04T13:53:46.809Z [404] PATCH /api/team/693190a92beefad742a91b55
+Error: Team member not found
+    /src/services/teamService.js:48:25)
+    /src/controllers/teamController.js:19:18)
+

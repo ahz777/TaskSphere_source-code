@@ -5,7 +5,7 @@ module.exports = (sequelize) => {
     'SqlProject',
     {
       id: {
-        type: DataTypes.STRING,
+        type: DataTypes.STRING(24),
         primaryKey: true,
         allowNull: false,
       },
