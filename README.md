@@ -1,3 +1,5 @@
+**Run this file in the preview mode**
+
 Getting The Environment Ready :-
 
 1- start mongoDB/PostgreSQL local servers
@@ -17,182 +19,160 @@ that should contain all the available api requests in the project
 
 API Requests :-
 
-/------------------------/ projectRoutes /------------------------/
+**createProject [POST] [api/projects/]**  
+![alt text](images/image-1.png)
 
-1- createProject [api/projects/] [POST]
+the response  
+![alt text](images/image-9.png)
 
-creates a project with a
-title > string - unique - required
-description > string
-deadline > string - future date
-teamMembers > array of teamMember id/s
+empty title  
+![alt text](images/image-3.png)
 
-example
-{
-"title": "TaskSphere",
-"description": "Modular Task & Project Management Backend API",
-"deadline": "2025-11-28",
-"teamMembers": []
-}
+past deadline  
+![alt text](images/image-5.png)
 
-if the there is a project with the same title exist it respond back with
-{
-"message": "A project with this title already exists"
-}
+project with this title already exists  
+![alt text](images/image-6.png)
 
-sending an empty project title gets response
-{
-"message": "Project title is required"
-}
+using an id for a not existed team member  
+![alt text](images/image-7.png)
 
-if the deadline is a past date it respond back with
-{
-"message": "Deadline cannot be in the past"
-}
+**getAllProjects [GET] [api/projects/]**  
+![alt text](images/image-14.png)
 
-/-----------------------------------------------------/
+the response  
+![alt text](images/image-2.png)
 
-2- getAllProjects [api/projects] [GET]
+in case we did't create a project yet  
+![alt text](images/image.png)
 
-returns an array with all the created projects
+**getProject [GET] [api/projects/p:id]**  
+![alt text](images/image-10.png)
 
-if no project was created it respond back with
-{
-"message": "No projects found"
-}
+response  
+![alt text](images/image-11.png)
 
-/-----------------------------------------------------/
+**updateProject [PATCH] [api/projects/p:id]**  
+![alt text](images/image-18.png)
 
-3- getProject [api/projects/p:id] [GET]
+response  
+![alt text](images/image-19.png)
 
-respond back with an object that contain the project information with the used p:id
+**deleteProject [DELETE] [api/projects/p:id]**  
+![alt text](images/image-21.png)
 
-when using un existed project id in respond back with
-{
-"message": "Project not found"
-}
+response  
+![alt text](images/image-22.png)
 
-/-----------------------------------------------------/
+**createMember [POST] [api/team/]**  
+![alt text](images/image-23.png)
 
-4- updateProject [api/projects/p:id] [PATCH]
+the response  
+![alt text](images/image-24.png)
 
-follows the same rules as createProject for the entered data
+missing name or role  
+![alt text](images/image-25.png)
 
-respond back with an object that contain the updated project information with the used p:id
+**getMembers [GET] [api/team/]**  
+![alt text](images/image-26.png)
 
-when using un existed project id in respond back with
-{
-"message": "Project not found"
-}
+the response  
+![alt text](images/image-29.png)
 
-/-----------------------------------------------------/
+**getMember [GET] [api/team/m:id]**  
+![alt text](images/image-30.png)
 
-5- deleteProject [api/projects/pid] [DELETE]
+the response  
+![alt text](images/image-31.png)
 
-respond back with
-{
-"message": "Project deleted successfully",
-"id": "p:id"
-}
+**updateMember [PATCH] [api/team/m:id]**  
+![alt text](images/image-32.png)
 
-when using un non existed project id in respond back with
-{
-"message": "Project not found"
-}
+the response  
+![alt text](images/image-33.png)
 
-/------------------------/ teamRoutes /------------------------/
+**deleteMember [DELETE] [api/team/]**  
+![alt text](images/image-27.png)
 
-6- createMember [api/team] [POST]
+the response  
+![alt text](images/image-28.png)
 
-creates a member with a
-name > string - required
-role > string - required
+**createTask [POST] [api/tasks/]**  
+![alt text](images/image-44.png)
 
-sending an empty name or role gets the response
-{
-"message": "Name and role are required"
-}
+response  
+![alt text](images/image-43.png)
 
-sending less than 2 characters gets the response
-{
-"message": "Name/Role must be at least 2 characters"
-}
+when project or assigned team member are missing  
+![alt text](images/image-37.png)
 
-/-----------------------------------------------------/
+past due date  
+![alt text](images/image-38.png)
 
-7- getMembers [api/team] [GET]
+when using wrong status value  
+![alt text](images/image-39.png)
 
-returns an array with all the members
+when using not existed id for member  
+![alt text](images/image-40.png)
 
-if no member was created it respond back with
-{
-"message": "No team members found"
-}
+when using not existed id for project  
+![alt text](images/image-41.png)
 
-/-----------------------------------------------------/
+when title is missing  
+![alt text](images/image-42.png)
 
-8- getMember [api/team/m:id] [GET]
+**getTasks [GET] [api/tasks/]**  
+![alt text](images/image-34.png)
 
-respond back with an object that contain the member information with the used m:id
+response  
+![alt text](images/image-46.png)
 
-when using un non existed member id in respond back with
-{
-"message": "Team Member not found"
-}
+when no tasks created yet  
+![alt text](images/image-35.png)
 
-/-----------------------------------------------------/
+**getTask [GET] [api/tasks/t:id]**  
+![alt text](images/image-47.png)
 
-9- updateMember [api/team/m:id] [PATCH]
+response  
+![alt text](images/image-48.png)
 
-respond back with an object that contain the updated member information with the used m:id
+when no tasks found for the used id  
+![alt text](images/image-45.png)
 
-when using un non existed member id in respond back with
-{
-"message": "Team Member not found"
-}
+**updateTask [PATCH] [api/tasks/t:id]**  
+![alt text](images/image-49.png)
 
-/-----------------------------------------------------/
+response  
+![alt text](images/image-50.png)
 
-10- deleteMember [api/team/m:id] [DELETE]
-respond back with
-{
-"message": "Member deleted successfully",
-"id": "m:id"
-}
+**deleteTask [DELETE] [api/tasks/t:id]**  
+![alt text](images/image-51.png)
 
-when using un existed member id in respond back with
-{
-"message": "Team member not found"
-}
+response  
+![alt text](images/image-52.png)
 
-/------------------------/ taskRoutes /------------------------/
+**generateTaskReport [GET] [api/reports/tasks]**  
+![alt text](images/image-53.png)
 
-11- createTask
+response  
+![alt text](images/image-54.png)
 
-/-----------------------------------------------------/
-12- getTasks
-/-----------------------------------------------------/
-13- getTask
-/-----------------------------------------------------/
-14- updateTask
-/-----------------------------------------------------/
-15- deleteTask
-/-----------------------------------------------------/
+**status [GET] [/status]**  
+![alt text](images/image-55.png)
 
-16- generateTaskReport
-/-----------------------------------------------------/
+response  
+![alt text](images/image-56.png)
 
-17- status
-/-----------------------------------------------------/
-when sending any incorrect data formate it respond back with
-{
-"message": "Invalid JSON payload",
-"details": {
-"details": "Request body contains malformed JSON. Fix formatting and try again."
-}
-}
+in browser  
+![alt text](images/image-57.png)
 
-when using invalid mongo id format in a request it respond with
-{
-"message": "Invalid ID format"
-}
+**Common Error Msgs**
+
+invalid format  
+![alt text](images/image-4.png)
+
+using not existed id (project for example)  
+![alt text](images/image-12.png)
+
+using invalid id  
+![alt text](images/image-13.png)
